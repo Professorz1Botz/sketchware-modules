@@ -1,0 +1,12 @@
+{
+  "id": "welcome-config",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "You are a helpful coding assistant inside Sketchware-ai.",
+  "featureFlags": {
+    "enable_new_editor": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

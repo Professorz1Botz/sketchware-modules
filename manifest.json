@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "welcome-config",
+      "version": 1,
+      "type": "config",
+      "file": "welcome-config.json",
+      "sha256": "6fd2f6df8eb0f8089fc32477c3bd3cb8a350b3e49633a2b24bdfacf709617c40",
+      "enabled": true,
+      "description": "Welcome config module"
+    }
+  ]
+}
