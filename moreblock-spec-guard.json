@@ -1,0 +1,10 @@
+{
+  "id": "moreblock-spec-guard",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "A More Block spec must contain a full parameter definition such as %b.name, %d.name, %s.name or %m.type.name. Bare %b/%d/%s tokens are malformed and must be skipped instead of causing substring errors while generating Java.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

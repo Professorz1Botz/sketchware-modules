@@ -54,6 +54,33 @@
       "sha256": "4a2e158720dea15818a7c09b06d3375a1e842a26e3253f4c54ddafa6914c6679",
       "enabled": true,
       "description": "Show source code menu entry with syntax check and overwrite/normal-edit save choice"
+    },
+    {
+      "id": "error-report-and-theme-fixes",
+      "version": 1,
+      "type": "config",
+      "file": "error-report-and-theme-fixes.json",
+      "sha256": "21129be87e3044e10b98aef0aef4ac72afaa75c1fcaf924e53c3f8d118a73c0a",
+      "enabled": true,
+      "description": "Readable error dialogs with Copy and opaque AI panel"
+    },
+    {
+      "id": "build-aapt2-assets",
+      "version": 1,
+      "type": "config",
+      "file": "build-aapt2-assets.json",
+      "sha256": "093d93409e537185fbcc2da27b2e9da3e2b254db0e6b500aab1b302d1b319a92",
+      "enabled": true,
+      "description": "Ensure aapt2 assets are packaged for every ABI"
+    },
+    {
+      "id": "moreblock-spec-guard",
+      "version": 1,
+      "type": "config",
+      "file": "moreblock-spec-guard.json",
+      "sha256": "c980ab022ee4e20c87a9b817bc52a325246c8b11c01d311a456ee92c1d4e3328",
+      "enabled": true,
+      "description": "Skip malformed More Block parameter specs during Java generation"
     }
   ]
 }

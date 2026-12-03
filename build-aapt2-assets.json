@@ -1,0 +1,10 @@
+{
+  "id": "build-aapt2-assets",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Before building, verify that the device architecture has a matching aapt2 asset. The build host must package app/src/main/assets/aapt/aapt2-<abi> for every supported ABI (arm64-v8a, armeabi-v7a, x86, x86_64). A missing aapt2 asset is a packaging problem, not an unsupported device.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

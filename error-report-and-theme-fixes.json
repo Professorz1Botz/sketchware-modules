@@ -1,0 +1,13 @@
+{
+  "id": "error-report-and-theme-fixes",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When reporting a Java or build error to the user, show the first meaningful line and offer to copy the full diagnostic; never paste a long parser stack trace into the chat. Keep AI panels opaque and consistent across themes.",
+  "featureFlags": {
+    "error_report_copy": true,
+    "ai_sheet_opaque_background": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
