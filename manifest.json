@@ -36,6 +36,24 @@
       "sha256": "126b44d41ca8dc3fd811c17ae189d55b71a63fc5457bb0bb4b5e179995ff1af3",
       "enabled": true,
       "description": "In-place strings editing plus on-disk persistence and reference-cascade rules"
+    },
+    {
+      "id": "ai-sheet-height-and-performance",
+      "version": 1,
+      "type": "config",
+      "file": "ai-sheet-height-and-performance.json",
+      "sha256": "f5cc7a30ddf3e595d9628d2947186128b83fd8a0429071f91a287da14e6655fa",
+      "enabled": true,
+      "description": "Taller AI sheet and coalesced streaming updates to stop chat lag"
+    },
+    {
+      "id": "design-source-code-editor",
+      "version": 1,
+      "type": "config",
+      "file": "design-source-code-editor.json",
+      "sha256": "4a2e158720dea15818a7c09b06d3375a1e842a26e3253f4c54ddafa6914c6679",
+      "enabled": true,
+      "description": "Show source code menu entry with syntax check and overwrite/normal-edit save choice"
     }
   ]
 }

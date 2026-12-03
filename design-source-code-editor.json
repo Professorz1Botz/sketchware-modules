@@ -1,0 +1,14 @@
+{
+  "id": "design-source-code-editor",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When editing an Activity's generated Java, syntax-check before saving and ask whether the result should overwrite the block-generated code (source override) or stay a normal edit that keeps blocks in the build. Never report the edit as applied unless the file was actually written and the build mode was set.",
+  "featureFlags": {
+    "design_source_code_menu": true,
+    "source_code_save_choice": true,
+    "source_code_syntax_check": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
