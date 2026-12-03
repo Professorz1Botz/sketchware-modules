@@ -5,7 +5,8 @@
   "systemPrompt": "Keep responses focused and incremental on small devices: short sentences, small code blocks, and one tool call at a time when possible. Long single responses stream slowly and make the editor lag; prefer concise progress updates over large prose dumps.",
   "featureFlags": {
     "ai_sheet_tall": true,
-    "ai_stream_ui_throttle": true
+    "ai_stream_ui_throttle": true,
+    "ai_message_cache": true
   },
   "apiEndpointOverrides": {},
   "providerPresets": [],

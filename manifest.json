@@ -42,7 +42,7 @@
       "version": 1,
       "type": "config",
       "file": "ai-sheet-height-and-performance.json",
-      "sha256": "f5cc7a30ddf3e595d9628d2947186128b83fd8a0429071f91a287da14e6655fa",
+      "sha256": "d5f805704119e5e6299ca2e0b1ddc05b691bf96b49524643f8179da12bdb8400",
       "enabled": true,
       "description": "Taller AI sheet and coalesced streaming updates to stop chat lag"
     },
