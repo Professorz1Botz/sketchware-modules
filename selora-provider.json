@@ -1,0 +1,10 @@
+{
+  "id": "selora-provider",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Selora is an OpenAI-compatible AI gateway at https://api.selora.lol. Use its /v1/models endpoint for model discovery and /v1/chat/completions for chat, with the user-supplied Bearer API key from AI Settings. Only offer model ids actually returned by GET /v1/models (verified 2026-12-03: gpt-6.1-sol, gpt-6-astra, gpt-6-sol, gpt-6-luna, gpt-5-6-sol, gpt-5-6-luna, claude-opus-5-5, claude-opus-5, claude-opus-4-8, claude-opus-4-7, claude-opus-4-6, claude-sonnet-5-5, claude-sonnet-5, claude-fable-5-1, claude-fable-5, claude-haiku-5-5, claude-haiku-4-5-20251001, claude-haiku-4-5, deepseek-v4-pro, deepseek-v4.1-flash-1017, glm-5.3, glm-5.3-flash, kimi-k3.1-pro, kimi-k3, hy4). Never invent or assume model ids. Selora's free trial is currently paused by the operator: when the provider returns trial_paused, show that exact explanation instead of a misleading 'empty response' or a generic 403. Reuse the shared OpenAI-compatible streaming and tool-call path; do not add a duplicate client.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

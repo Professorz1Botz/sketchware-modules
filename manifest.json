@@ -180,6 +180,15 @@
       "sha256": "b03bc01c3ab4b2d5c24a7ba712155c2b4a772120750f964f86a14c5a842a2e57",
       "enabled": true,
       "description": "AI tools sidebar starts collapsed with a clear open/close label"
+    },
+    {
+      "id": "selora-provider",
+      "version": 1,
+      "type": "config",
+      "file": "selora-provider.json",
+      "sha256": "03e585af6b9630110a42ce7b258636b4f3b4d1d19e0162ee9ed350ec380a6370",
+      "enabled": true,
+      "description": "Selora OpenAI-compatible provider with verified models and clear trial_paused errors"
     }
   ]
 }
