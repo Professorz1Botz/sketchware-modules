@@ -1,0 +1,12 @@
+{
+  "id": "bug-report-multiple-images",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When a user reports a bug with several screenshots, attach all of them (up to five) rather than only the last one, and refer to them as screenshot 1..N in the issue body.",
+  "featureFlags": {
+    "bug_report_multi_images": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

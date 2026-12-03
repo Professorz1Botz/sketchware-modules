@@ -81,6 +81,15 @@
       "sha256": "c980ab022ee4e20c87a9b817bc52a325246c8b11c01d311a456ee92c1d4e3328",
       "enabled": true,
       "description": "Skip malformed More Block parameter specs during Java generation"
+    },
+    {
+      "id": "bug-report-multiple-images",
+      "version": 1,
+      "type": "config",
+      "file": "bug-report-multiple-images.json",
+      "sha256": "c54eacdc2a95aac2e40989ff8c293acad7d8ab0fbba5e8e348628c246cfa4b04",
+      "enabled": true,
+      "description": "Allow several screenshots per bug report"
     }
   ]
 }
