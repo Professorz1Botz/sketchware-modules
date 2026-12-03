@@ -1,0 +1,10 @@
+{
+  "id": "ai-sidebar-collapsed-default",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "The AI tools sidebar must start collapsed and icon-only. Open it only when the user taps the sidebar control, update that control's accessibility label between 'Open tools sidebar' and 'Close tools sidebar', and never let it cover the chat on first open.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

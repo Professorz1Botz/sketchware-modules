@@ -1,0 +1,10 @@
+{
+  "id": "ai-chat-scroll-and-stacking",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Keep one assistant bubble per turn: append tool progress and the final answer into the same bubble instead of stacking several near-empty cards. While a response is live render plain text and switch to Markdown only once, and never smooth-scroll the chat on every insert — jump only when the user is already near the bottom. Long chat histories must stay smooth on low-RAM phones.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

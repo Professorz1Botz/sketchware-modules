@@ -162,6 +162,24 @@
       "sha256": "a22ee54e24876396b521a225293b1c310f4a9d19e6f294a315e94b32c513fc66",
       "enabled": true,
       "description": "Clear OFFLINE/ONLINE mode labels and immediate refresh after switching"
+    },
+    {
+      "id": "ai-chat-scroll-and-stacking",
+      "version": 1,
+      "type": "config",
+      "file": "ai-chat-scroll-and-stacking.json",
+      "sha256": "68ed52234acdcdf82027fec646c34fdf4c7d10930770cfcb7d5b620ee1c29c3b",
+      "enabled": true,
+      "description": "Single assistant bubble per turn and smoother chat scrolling"
+    },
+    {
+      "id": "ai-sidebar-collapsed-default",
+      "version": 1,
+      "type": "config",
+      "file": "ai-sidebar-collapsed-default.json",
+      "sha256": "b03bc01c3ab4b2d5c24a7ba712155c2b4a772120750f964f86a14c5a842a2e57",
+      "enabled": true,
+      "description": "AI tools sidebar starts collapsed with a clear open/close label"
     }
   ]
 }
