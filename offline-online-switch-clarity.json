@@ -1,0 +1,10 @@
+{
+  "id": "offline-online-switch-clarity",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Make the active AI engine unmistakable in every AI sheet. Label it OFFLINE (on-device) or ONLINE (cloud provider), refresh the header as soon as the sheet resumes after AI Settings, and never require the user to leave and reopen the project just to see which mode is active.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

@@ -153,6 +153,15 @@
       "sha256": "d625a51190bffec5b2323eda671e32aa2cf060af663a8bd0abdb7e939a24b4a7",
       "enabled": true,
       "description": "Convert Java source into native or project custom blocks instead of raw source"
+    },
+    {
+      "id": "offline-online-switch-clarity",
+      "version": 1,
+      "type": "config",
+      "file": "offline-online-switch-clarity.json",
+      "sha256": "a22ee54e24876396b521a225293b1c310f4a9d19e6f294a315e94b32c513fc66",
+      "enabled": true,
+      "description": "Clear OFFLINE/ONLINE mode labels and immediate refresh after switching"
     }
   ]
 }
