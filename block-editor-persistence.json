@@ -1,0 +1,14 @@
+{
+  "id": "block-editor-persistence",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "After changing blocks, save with the editor's Save action or the toolbar back arrow and verify the change by reopening the event before reporting success. A toast alone is not proof: the logic file must be written and the block list re-read. When you edit code in the code viewer and save, reload the model from disk before rendering blocks again; never copy a stale canvas over a saved event.",
+  "featureFlags": {
+    "block_editor_flush_on_return": true,
+    "block_editor_save_on_toolbar_back": true,
+    "code_viewer_reload_on_save": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "strings-editor-persistence",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "String edits must be written to files/resource/values/strings.xml and verified by reopening the Strings palette. Use in-place edit/reset controls; do not navigate away from the palette for a single value. A key rename must cascade to every getResStr block, R.string reference and @string reference before reporting success. Never silently rewrite a string that is managed by the app label unless the user explicitly asks for it.",
+  "featureFlags": {
+    "string_editor_inplace_dialog": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

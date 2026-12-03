@@ -9,6 +9,33 @@
       "sha256": "6fd2f6df8eb0f8089fc32477c3bd3cb8a350b3e49633a2b24bdfacf709617c40",
       "enabled": true,
       "description": "Welcome config module"
+    },
+    {
+      "id": "ai-project-full-access",
+      "version": 1,
+      "type": "config",
+      "file": "ai-project-full-access.json",
+      "sha256": "f95c4f3254e9e6bd35f2948eff8b258b67756eec5d0bf8aa3237a8761d959751",
+      "enabled": true,
+      "description": "AI app-creation chain: use the concrete sc_id returned by create_project in every later tool call"
+    },
+    {
+      "id": "block-editor-persistence",
+      "version": 1,
+      "type": "config",
+      "file": "block-editor-persistence.json",
+      "sha256": "4d0d1147014264acd6ea8c178569ead974cad12539f01b825f1668208fce7538",
+      "enabled": true,
+      "description": "Block editor save/return and code-viewer reload rules so edits survive leaving the editor"
+    },
+    {
+      "id": "strings-editor-persistence",
+      "version": 1,
+      "type": "config",
+      "file": "strings-editor-persistence.json",
+      "sha256": "126b44d41ca8dc3fd811c17ae189d55b71a63fc5457bb0bb4b5e179995ff1af3",
+      "enabled": true,
+      "description": "In-place strings editing plus on-disk persistence and reference-cascade rules"
     }
   ]
 }

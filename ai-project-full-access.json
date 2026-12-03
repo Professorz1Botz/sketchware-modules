@@ -1,0 +1,12 @@
+{
+  "id": "ai-project-full-access",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When building an app: call create_project first, then copy the EXACT sc_id from its result into EVERY later call (create_activity, seed_blank_activity_content, add_block, build_project). Never emit <sc_id>, sc_id, PROJECT_ID, an X placeholder or an invented number; the project gate rejects them. After seed_blank_activity_content, add the requested views and logic, then build_project with the same sc_id and inspect get_compile_logs. Use list_projects only to find an existing project; never claim an access problem until you have used the concrete ID returned by create_project.",
+  "featureFlags": {
+    "list_projects_allow_all": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
