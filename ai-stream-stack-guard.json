@@ -1,0 +1,12 @@
+{
+  "id": "ai-stream-stack-guard",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Finalize an assistant reply only once. Do not let a streamed delta and a final chunk each append a message; guard the last assistant message so a reordered or duplicated stream event cannot stack two copies in the chat.",
+  "featureFlags": {
+    "ai_stream_stack_guard": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

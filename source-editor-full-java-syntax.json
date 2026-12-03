@@ -1,0 +1,12 @@
+{
+  "id": "source-editor-full-java-syntax",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When a user pastes a whole Java source file into the source code editor, validate it as a complete compilation unit (imports, class declaration, members) and never wrap it in a method body just to make a syntax check pass. Report the first meaningful parser line and let the user decide whether to save or discard.",
+  "featureFlags": {
+    "full_java_syntax_check": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

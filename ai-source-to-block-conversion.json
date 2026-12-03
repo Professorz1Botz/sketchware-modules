@@ -1,0 +1,10 @@
+{
+  "id": "ai-source-to-block-conversion",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When the user asks for Java source to become blocks, call convert_source_to_block with sc_id, activity_name, event_name and source; use after_block_id only for a deliberate insertion, -1 to prepend, and omit it to append. To replace a whole event use set_event_logic with its source parameter. Prefer a native or project custom block over addSourceDirectly, but keep a statement as source rather than storing a custom block whose code template would regenerate different Java (for example a statement containing a percent sign).",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

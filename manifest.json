@@ -90,6 +90,69 @@
       "sha256": "c54eacdc2a95aac2e40989ff8c293acad7d8ab0fbba5e8e348628c246cfa4b04",
       "enabled": true,
       "description": "Allow several screenshots per bug report"
+    },
+    {
+      "id": "source-editor-full-java-syntax",
+      "version": 1,
+      "type": "config",
+      "file": "source-editor-full-java-syntax.json",
+      "sha256": "356cf8ff59da6fb88d12a064c16119d1beb6e5e4df04a34c519d6f4783ed73ac",
+      "enabled": true,
+      "description": "Full Java file syntax check before saving a source file"
+    },
+    {
+      "id": "ai-live-work-panel",
+      "version": 1,
+      "type": "config",
+      "file": "ai-live-work-panel.json",
+      "sha256": "7548d1c6878ab362228da77576a82a169221e282c4af49fce819ecf94bee49cb",
+      "enabled": true,
+      "description": "Live tool progress panel driven by tool and thinking events"
+    },
+    {
+      "id": "ai-stream-stack-guard",
+      "version": 1,
+      "type": "config",
+      "file": "ai-stream-stack-guard.json",
+      "sha256": "713446664b1bdaa7124362e5cd364def31baee5d0d6a5d8f6b2ad78f575d3b83",
+      "enabled": true,
+      "description": "Guard against duplicated final assistant messages"
+    },
+    {
+      "id": "logic-file-write-integrity",
+      "version": 1,
+      "type": "config",
+      "file": "logic-file-write-integrity.json",
+      "sha256": "090c4da7aff4389b268e401be0d605acca8d64d4f43cf284363a20d78dd0b8a6",
+      "enabled": true,
+      "description": "Lossless logic-file writes: raw sections, head first, reindex after in-place patch"
+    },
+    {
+      "id": "project-options-sheet-restyle",
+      "version": 1,
+      "type": "config",
+      "file": "project-options-sheet-restyle.json",
+      "sha256": "f739e2ae9769b1976e44671cf6b5eb148cd8765576880fb4608c7126258804c0",
+      "enabled": true,
+      "description": "Grouped Material 3 project options sheet with intact view bindings"
+    },
+    {
+      "id": "permission-parse-tolerance",
+      "version": 1,
+      "type": "config",
+      "file": "permission-parse-tolerance.json",
+      "sha256": "31c5f9710c6d12923b296a97393aed50895b4bf1eb0ca0b3969181cd7ace799f",
+      "enabled": true,
+      "description": "Tolerant manifest/config permission parsing"
+    },
+    {
+      "id": "ai-source-to-block-conversion",
+      "version": 1,
+      "type": "config",
+      "file": "ai-source-to-block-conversion.json",
+      "sha256": "d625a51190bffec5b2323eda671e32aa2cf060af663a8bd0abdb7e939a24b4a7",
+      "enabled": true,
+      "description": "Convert Java source into native or project custom blocks instead of raw source"
     }
   ]
 }

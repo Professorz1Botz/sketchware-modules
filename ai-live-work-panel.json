@@ -1,0 +1,12 @@
+{
+  "id": "ai-live-work-panel",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "While a tool is running, keep the work panel visible and update it from tool start/progress/completion and thinking events. Show which tool is active and what it is doing instead of a silent chat bubble; clear the panel only when the final answer is posted.",
+  "featureFlags": {
+    "ai_live_work_panel": true
+  },
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

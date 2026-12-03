@@ -1,0 +1,10 @@
+{
+  "id": "project-options-sheet-restyle",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Present project actions as a grouped Material sheet: drag handle, title with project id chip, a CONFIGURE label, scrollable cards with icon chips and chevrons, and a distinct destructive card for errors. Keep every existing view binding id intact so no click listener is lost.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

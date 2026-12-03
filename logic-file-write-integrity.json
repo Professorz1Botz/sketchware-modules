@@ -1,0 +1,10 @@
+{
+  "id": "logic-file-write-integrity",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "A write to a Sketchware logic file must preserve every section verbatim. Keep _var, _list, _func, _events and _components as raw lines instead of parsing them as blocks; keep block ids >= 1 and unique; put the chain head on the first line because Fx.a() and the logic editor both read get(0) as the root; and re-read a BlockEntry after patching its JSON in place so nextBlock/subStack links are not stale. A stale id snapshot can silently drop the new chain from the live project model.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "permission-parse-tolerance",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When reading a manifest or configuration, tolerate blank, commented and duplicate permission entries instead of aborting the whole parse on the first malformed line. Keep the original text available so a tolerant read never rewrites the source.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
