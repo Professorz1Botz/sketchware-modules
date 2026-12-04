@@ -1,0 +1,10 @@
+{
+  "id": "recyclerview-layout-safe-notify",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Defer RecyclerView data-change notifications with View.post() whenever the list is computing a layout or scrolling. This prevents 'Cannot call this method while RecyclerView is computing a layout or scrolling' in AI Settings when an API-key field focus change triggers a model refresh. Keep provider toggles, model counts and group expand/collapse responsive on one tap.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
