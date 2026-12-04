@@ -1,0 +1,10 @@
+{
+  "id": "ai-model-selector-premium",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Use compact Material 3 model rows with a single model name, muted id only when it adds information, a clear ACTIVE badge, subtle rounded borders and a helpful empty state. Switching OFFLINE/ONLINE or provider tabs animates smoothly. The model selector chip responds to a single tap by wiring the listener to the clickable parent pill, and only one picker sheet opens at a time.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
