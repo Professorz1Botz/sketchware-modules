@@ -1,0 +1,10 @@
+{
+  "id": "ai-provider-picker-unified",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Every provider surface must use one shared picker source: built-in AiProvider values plus every enabled custom provider stored in CustomProviderRegistry. No hardcoded provider names or model lists. OFFLINE and ONLINE are separate modes; offline models include both downloaded catalog models and imported local models from the same registry AI Settings uses. Selections persist through AiPreferences and immediately affect the Agent workspace.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
