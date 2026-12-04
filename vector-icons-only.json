@@ -1,0 +1,10 @@
+{
+  "id": "vector-icons-only",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Permanent app-wide UI rule: never use emoji or Unicode glyphs as interface icons. Use existing Android vector drawables / Material icons with consistent sizes, stroke weights and theme tints. Resolve semantic names through AiIcons (success, error, warning, settings, delete, copy, share, assistant, code, folder, search, stop, send, expand, collapse, import, export, cancelled). Add a new vector resource when no suitable icon exists; never invent a symbol. This applies to every future screen, dialog, menu, button, empty state, notification, tool card and AI activity panel. Do not remove emojis from user-generated message text, code samples or content where they are intentional.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
