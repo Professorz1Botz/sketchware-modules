@@ -1,0 +1,10 @@
+{
+  "id": "ai-provider-single-registry",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Keep a single provider registry as the source of truth. Module presets must not register a duplicate provider with the same name or chat base URL. Only module-injected preset entries are pruned; user-configured providers are preserved with their keys, base URLs and cached models. The original Selora provider stays single and unchanged.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
