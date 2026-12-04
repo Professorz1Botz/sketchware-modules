@@ -189,6 +189,78 @@
       "sha256": "03e585af6b9630110a42ce7b258636b4f3b4d1d19e0162ee9ed350ec380a6370",
       "enabled": true,
       "description": "Selora OpenAI-compatible provider with verified models and clear trial_paused errors"
+    },
+    {
+      "id": "recyclerview-layout-safe-notify",
+      "version": 1,
+      "type": "config",
+      "file": "recyclerview-layout-safe-notify.json",
+      "sha256": "21711b99d352fa2d036d626c90bc54f7abf186a8b8b2e1b1d9a031e7ca544c60",
+      "enabled": true,
+      "description": "Defer RecyclerView data-change notifications with View.post() whenever the list is computing a layout or scrol"
+    },
+    {
+      "id": "ai-provider-picker-unified",
+      "version": 1,
+      "type": "config",
+      "file": "ai-provider-picker-unified.json",
+      "sha256": "9ab290ef0f1ac1b42870784653c6c7f9dd945c40725befa03360f8f15ccca365",
+      "enabled": true,
+      "description": "Every provider surface must use one shared picker source: built-in AiProvider values plus every enabled custom"
+    },
+    {
+      "id": "ai-settings-bottom-sheet-functional",
+      "version": 1,
+      "type": "config",
+      "file": "ai-settings-bottom-sheet-functional.json",
+      "sha256": "b09cf5d3d65f535006ade62162b3a90b5680defdda4e96b339cf669463d0466e",
+      "enabled": true,
+      "description": "AI Settings opened from the Agent workspace is a full-screen expandable BottomSheetDialog inflating the existi"
+    },
+    {
+      "id": "custom-provider-raw-response",
+      "version": 1,
+      "type": "config",
+      "file": "custom-provider-raw-response.json",
+      "sha256": "81b8b1810eb5920bc57a6d62ed8f9cc5ef4444fb664f26b1f760991c681fd7dd",
+      "enabled": true,
+      "description": "When a custom provider answers, show the actual HTTP response: request URL with key-like query values masked, "
+    },
+    {
+      "id": "ai-client-init-model-health",
+      "version": 1,
+      "type": "config",
+      "file": "ai-client-init-model-health.json",
+      "sha256": "dc8e50e5f71d80c0c1030e77fbd3379447270310e41d6913b2f0360f70283bb5",
+      "enabled": true,
+      "description": "Create API clients from the saved provider configuration using the shared client factory. A stale CUSTOM selec"
+    },
+    {
+      "id": "ai-model-selector-premium",
+      "version": 1,
+      "type": "config",
+      "file": "ai-model-selector-premium.json",
+      "sha256": "725af7e96ea61acd6c795d77c4e854c3992d2b3fafd92f44f32a0d8a29f8cfda",
+      "enabled": true,
+      "description": "Use compact Material 3 model rows with a single model name, muted id only when it adds information, a clear AC"
+    },
+    {
+      "id": "ai-provider-single-registry",
+      "version": 1,
+      "type": "config",
+      "file": "ai-provider-single-registry.json",
+      "sha256": "4866b1051857591ab1abd0f6b820b788155217b32a5bbee8416ac47f7dc78b28",
+      "enabled": true,
+      "description": "Keep a single provider registry as the source of truth. Module presets must not register a duplicate provider "
+    },
+    {
+      "id": "ai-java-to-blocks",
+      "version": 1,
+      "type": "config",
+      "file": "ai-java-to-blocks.json",
+      "sha256": "16675d3ff51b2e6fd752b2a5ecad54148f0343f012f2479c896d7b21d6d11136",
+      "enabled": true,
+      "description": "When the AI edits Java in the logic editor or converts pasted source, each statement becomes a native block wh"
     }
   ]
 }
