@@ -1,0 +1,10 @@
+{
+  "id": "custom-provider-raw-response",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When a custom provider answers, show the actual HTTP response: request URL with key-like query values masked, HTTP status and message, Content-Type, and the raw body exactly as received. Support OpenAI JSON choices, SSE data events, Anthropic content blocks and inline error objects. If no parser yields text or tool calls, report the raw body instead of 'empty response'. Never print Authorization headers or API keys.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
