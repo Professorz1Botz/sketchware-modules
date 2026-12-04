@@ -1,0 +1,10 @@
+{
+  "id": "ai-settings-bottom-sheet-functional",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "AI Settings opened from the Agent workspace is a full-screen expandable BottomSheetDialog inflating the existing AI Settings layout and reusing the same adapters, preferences, model managers and Activities. Every visible control must work: response style and performance profiles, project knowledge, diagnostics, timeout and reasoning sliders, GPU switches, system prompt, layout provider and morph settings. No decorative buttons or duplicate settings engine.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
