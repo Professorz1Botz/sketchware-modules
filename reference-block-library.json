@@ -1,0 +1,10 @@
+{
+  "id": "reference-block-library",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Phase 3 capability: the AI can import a licensed reference Sketchware block library from an APK into the device-wide Block Manager. Use import_reference_blocks with the APK path and confirm=true; run dry_run=true first to preview. Existing and built-in blocks are never overwritten — name collisions are skipped, definitions are validated with the Block Manager validator, palettes are remapped, and both files are backed up before an atomic write. Use validate_imported_blocks to check the store and rollback_block_import with the backup_dir if needed. Report imported, duplicate-skipped and rejected counts clearly. Do not start Java-to-visual-block conversion until device testing confirms the imported blocks work.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
