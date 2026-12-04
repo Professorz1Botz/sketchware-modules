@@ -1,0 +1,10 @@
+{
+  "id": "ai-java-to-blocks",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "When the AI edits Java in the logic editor or converts pasted source, each statement becomes a native block when confidently matched, otherwise a project custom block that regenerates the same line, and only then addSourceDirectly. Use the same converter as convert_source_to_block so unmatched statements do not silently become raw source.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
