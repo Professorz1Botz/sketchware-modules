@@ -261,6 +261,24 @@
       "sha256": "16675d3ff51b2e6fd752b2a5ecad54148f0343f012f2479c896d7b21d6d11136",
       "enabled": true,
       "description": "When the AI edits Java in the logic editor or converts pasted source, each statement becomes a native block wh"
+    },
+    {
+      "id": "vector-icons-only",
+      "version": 1,
+      "type": "config",
+      "file": "vector-icons-only.json",
+      "sha256": "e5fc6c7b0d3891990305e3061fbc806cb4a8ba5a11c20bbef80bdac0710fef41",
+      "enabled": true,
+      "description": "Permanent app-wide UI rule: never use emoji or Unicode glyphs as interface icons. Use existing Android vector "
+    },
+    {
+      "id": "reference-block-library",
+      "version": 1,
+      "type": "config",
+      "file": "reference-block-library.json",
+      "sha256": "88f0a1c8f3a646c4dc067f38c3a6040992e39d47dc6201f44fb48b6da7f32c85",
+      "enabled": true,
+      "description": "Phase 3 capability: the AI can import a licensed reference Sketchware block library from an APK into the devic"
     }
   ]
 }
