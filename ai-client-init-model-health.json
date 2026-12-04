@@ -1,0 +1,10 @@
+{
+  "id": "ai-client-init-model-health",
+  "version": 1,
+  "type": "config",
+  "systemPrompt": "Create API clients from the saved provider configuration using the shared client factory. A stale CUSTOM selection with no configured custom provider migrates to the enabled built-in provider that holds the models. Failed chat pings from a paused trial, 403 or timeout must not disable a provider or wipe its cached model list. Report listed models accurately and preserve the user's enabled state.",
+  "featureFlags": {},
+  "apiEndpointOverrides": {},
+  "providerPresets": [],
+  "blockCodePatches": []
+}
